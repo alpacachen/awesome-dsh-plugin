@@ -1,0 +1,6 @@
+url: https://github.com/alpacachen/dsh-kanban
+name: alpacachen/dsh-kanban
+category: ui
+description:
+  en: 'A shared kanban board for people and AI agents in DeepSeek Harness: a Board tab in conversations plus 14 kanban_* AI tools, with per-workspace isolation and disk persistence.'
+  zh: '供人与 AI 代理共用的看板：会话内 Board 标签页加 14 个 kanban_* 工具，按工作区隔离并持久化到磁盘。'
